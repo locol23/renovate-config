@@ -192,8 +192,8 @@ importers:
         specifier: 17.6.3
         version: 17.6.3
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.2
+        version: 3.10.2
       renovate:
         specifier: 44.264.1
         version: 44.264.1(supports-color@7.2.0)(typanion@3.14.0)
@@ -2056,6 +2056,11 @@ packages:
 
   prettier@3.10.1:
     resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+    engines: {node: '>=14'}
+    hasBin: true
+
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -4761,6 +4766,8 @@ snapshots:
   picomatch@4.0.7: {}
 
   prettier@3.10.1: {}
+
+  prettier@3.10.2: {}
 
   pretty-ms@9.3.1:
     dependencies:
