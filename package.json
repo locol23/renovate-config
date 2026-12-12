@@ -24,7 +24,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "prettier": "3.10.2",
-    "renovate": "44.264.1"
+    "renovate": "45.15.3"
   },
   "lint-staged": {
     "*.{yml,yaml,md,json}": "prettier --write"
